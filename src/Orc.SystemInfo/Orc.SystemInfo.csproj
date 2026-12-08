@@ -25,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup Condition=" $(TargetFramework.StartsWith('net10.0')) ">
-    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="10.0.*" />
+    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.*" />
     <PackageReference Include="System.Management" Version="10.0.*" />
   </ItemGroup>
 
