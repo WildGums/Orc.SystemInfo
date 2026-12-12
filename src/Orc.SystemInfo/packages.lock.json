@@ -84,20 +84,20 @@
       },
       "System.Diagnostics.PerformanceCounter": {
         "type": "Direct",
-        "requested": "[10.0.*, )",
-        "resolved": "10.0.15",
-        "contentHash": "qS5s2UC1CZ7yMej6zDOzRxervhzrv2sfxbyrmiXxAnQ69pdKxzoj2PVQWJyq9E2CRcpNRCrhX8+zEuLtUaM9WQ==",
+        "requested": "[11.0.*, )",
+        "resolved": "11.0.1",
+        "contentHash": "R7dPOPkahVimnEE0VCeTf/na8yXu1SON77TOUR8iRaLG/+8v2doKL3n2TkvAALi+D5lg9jv1vuHD95gNoiacJw==",
         "dependencies": {
-          "System.Configuration.ConfigurationManager": "10.0.15"
+          "System.Configuration.ConfigurationManager": "11.0.1"
         }
       },
       "System.Management": {
         "type": "Direct",
         "requested": "[10.0.*, )",
-        "resolved": "10.0.15",
-        "contentHash": "U21LynVbH2ayLFLTqlLnd3hx52Fe/acpCXO4BAUIqfWs8CwFWT0zxlg8WR2+LZ7zcLgi/d08eq7rp4iLMMt+4w==",
+        "resolved": "10.0.16",
+        "contentHash": "x6pnKN/1OSWUGo5PHHvu6ataKhHfUmAEZMfjrlvyF7y7bOIdOXhEXDDHOo47LfzS2QMO+sjdghMwr7hjlUTy4Q==",
         "dependencies": {
-          "System.CodeDom": "10.0.15"
+          "System.CodeDom": "10.0.16"
         }
       },
       "WpfAnalyzers": {
@@ -197,27 +197,27 @@
       },
       "System.CodeDom": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "6oO8bbuYBjHWA9lZgDYRzVwtDwN5M1uW8MUcjiEHcHIEKM9B+xolkxVY9NCqzEn8yqGonMaat44cYKvv9TgYXw=="
+        "resolved": "10.0.16",
+        "contentHash": "h9R3zkggJXXxK5O4tR1Ile66oqBcGrK30HOF4dku4AflxJTU+suDFUIhBNAl39/w1z0868eRs5OOKZlQaIuZ/A=="
       },
       "System.Configuration.ConfigurationManager": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "AIJMj3a6xpgisz8lkBetOJB0gwVcX5EbKi282IkBnDISubkPnY3BIUxztARim3+mwTMF84+/z81cBAvXdy1l6A==",
+        "resolved": "11.0.1",
+        "contentHash": "4tXd00x0RR5nuITN7OeoMZBsCJljuPXCchREtvL3/rTZXUeXfdntWjoph+LwOL4Azo5968ZRWsphKcniCp4ieg==",
         "dependencies": {
-          "System.Diagnostics.EventLog": "10.0.15",
-          "System.Security.Cryptography.ProtectedData": "10.0.15"
+          "System.Diagnostics.EventLog": "11.0.1",
+          "System.Security.Cryptography.ProtectedData": "11.0.1"
         }
       },
       "System.Diagnostics.EventLog": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "d1ynyO/BvCyi8SI1m6/xASazxrZm20V/mTDJay4qmL947RsA5MEiMk1JWvafw6JX005VVBAHvjWQP1dRRBvYKw=="
+        "resolved": "11.0.1",
+        "contentHash": "Wv979ZuULHO6tPZKue5W5BHfDUQ5CraE5R5YlcFyzruqTssOT4ePSmo1Y6aTCHZu3WF6LukqeXQ+OOKwsgvxXg=="
       },
       "System.Security.Cryptography.ProtectedData": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "AG49oTxB0R4YQJzeIIHRgqyaI3SOT8Q8vEfGUcju2WxOvsBkDJU4FKTQ8gYQAYCxmHOHqyJL0UDGcCf8nzRoiw=="
+        "resolved": "11.0.1",
+        "contentHash": "+gV7Rrx2fQXRfCxeXqMTOaaWOpvRy6E/6iy2tnNiY3bjoptXHEZMP+PP/+xVdBi8uERH31u4nJk0lhKOh75yyA=="
       }
     },
     "net11.0": {
@@ -303,19 +303,19 @@
       "System.Diagnostics.PerformanceCounter": {
         "type": "Direct",
         "requested": "[11.0.*, )",
-        "resolved": "11.0.0",
-        "contentHash": "QyWQ02Soy64/Eom5szs8IGREfzI9THWuRfPaHdqj0rcHQCTaDJSwM8dQCl7q95loehX0E17CC8clYCTwtw0mhA==",
+        "resolved": "11.0.1",
+        "contentHash": "R7dPOPkahVimnEE0VCeTf/na8yXu1SON77TOUR8iRaLG/+8v2doKL3n2TkvAALi+D5lg9jv1vuHD95gNoiacJw==",
         "dependencies": {
-          "System.Configuration.ConfigurationManager": "11.0.0"
+          "System.Configuration.ConfigurationManager": "11.0.1"
         }
       },
       "System.Management": {
         "type": "Direct",
         "requested": "[11.0.*, )",
-        "resolved": "11.0.0",
-        "contentHash": "8x+8Jt/ASauIThRh7yT+kwiR7xmWbPMtTJ3p36EalBuOQZsq6NCqVejO3tlXaYQGb337zOATzrBqAzLgLa86Cg==",
+        "resolved": "11.0.1",
+        "contentHash": "jHh/AtKO2R9moMhMPHVSXVzF65iJdVHvLS8Fx7o8lGU41iveMNxUR5GPMSNR6BwC5UMcBAExcd8jai7//pYMrA==",
         "dependencies": {
-          "System.CodeDom": "11.0.0"
+          "System.CodeDom": "11.0.1"
         }
       },
       "WpfAnalyzers": {
@@ -367,27 +367,27 @@
       },
       "System.CodeDom": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "jhvI5UbF+HuOQ5k8lyNQN+pM6fn7OSWmVK99qK+EvepjY6Ec+lg3039rvgpvXw+cT135xtzfoPpLbqppois5XA=="
+        "resolved": "11.0.1",
+        "contentHash": "HmNWjxIvpzEZk4vURHjoR2bEEGRrwBuHxAvFpvIqM/2piBGAXa09667DVyMEAFwQ5iq7C5U995VvD1VG0W0ApQ=="
       },
       "System.Configuration.ConfigurationManager": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "EECIyxAPpkd/qek46ZGH/EyfEJHLS5BUxi627flzzoNsO6e4dpLC68Xj8Nl+YxFcfzBMWLu9/tyRKufbTshBAQ==",
+        "resolved": "11.0.1",
+        "contentHash": "4tXd00x0RR5nuITN7OeoMZBsCJljuPXCchREtvL3/rTZXUeXfdntWjoph+LwOL4Azo5968ZRWsphKcniCp4ieg==",
         "dependencies": {
-          "System.Diagnostics.EventLog": "11.0.0",
-          "System.Security.Cryptography.ProtectedData": "11.0.0"
+          "System.Diagnostics.EventLog": "11.0.1",
+          "System.Security.Cryptography.ProtectedData": "11.0.1"
         }
       },
       "System.Diagnostics.EventLog": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "lKore9DXE1q8o6ss6/M7++xBpn2FMS0axaAypBspYLqY5OT1ZRPLzFGwF18l61aXfXTPpwkx5tYh4zMUHoAv/g=="
+        "resolved": "11.0.1",
+        "contentHash": "Wv979ZuULHO6tPZKue5W5BHfDUQ5CraE5R5YlcFyzruqTssOT4ePSmo1Y6aTCHZu3WF6LukqeXQ+OOKwsgvxXg=="
       },
       "System.Security.Cryptography.ProtectedData": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "iS9iyAMwLDPFBzTdcREDkzRBYmwy7aENYl7EXxAvnNJNCbl7+UVRgJfWaVLtVjSeDmT3JIItgGODmuAPljXFww=="
+        "resolved": "11.0.1",
+        "contentHash": "+gV7Rrx2fQXRfCxeXqMTOaaWOpvRy6E/6iy2tnNiY3bjoptXHEZMP+PP/+xVdBi8uERH31u4nJk0lhKOh75yyA=="
       }
     }
   }
